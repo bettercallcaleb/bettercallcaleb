@@ -1,10 +1,5 @@
 <p align="center"><img src="./assets/header.svg" width="920" alt="bettercallcaleb: Security engineering, local AI, open source. What did the passing tests miss?"></p>
 
-<p align="center">
-  <a href="https://ramgpt.org/"><img src="./assets/portfolio.svg" width="150" alt="Portfolio"></a>
-  <a href="https://ramgpt.org/contributions/"><img src="./assets/contributions.svg" width="150" alt="Contributions"></a>
-  <a href="https://ramgpt.org/preprints/"><img src="./assets/preprints.svg" width="150" alt="Preprints"></a>
-</p>
 
 <p align="center"><a href="https://github.com/search?q=author%3Abettercallcaleb+is%3Apublic+is%3Apr&amp;type=pullrequests"><img src="./assets/activity.svg" width="920" alt="Selected work and public GitHub activity"></a></p>
 
@@ -24,7 +19,7 @@
 <tr><td><strong><a href="https://github.com/opticodev/servchart/pull/15">ServChart #15</a></strong></td><td>Lets operators hide selected containers with an opt-out label.</td></tr>
 </tbody></table>
 
-<p><a href="https://ramgpt.org/contributions/">Full contribution record →</a> &nbsp;·&nbsp; <a href="https://github.com/Pouzor/homelable/pull/697">Homelable #697</a> (IPv6 links in LiveView).</p>
+<p><a href="https://github.com/Pouzor/homelable/pull/697">Homelable #697</a> (IPv6 links in LiveView).</p>
 
 <h2>02 &nbsp;·&nbsp; Projects you can try</h2>
 
@@ -38,9 +33,3 @@
 
 <p>More local AI work: <a href="https://github.com/bettercallcaleb/gguf-loopadapter">GGUF LoopAdapter</a> (patched llama.cpp) and <a href="https://github.com/bettercallcaleb/budgetfit">BudgetFit</a> (held-out checks for token-budget policies).</p>
 
-<h2>03 &nbsp;·&nbsp; Research &amp; reproducibility</h2>
-
-<ul>
-<li><a href="https://ramgpt.org/preprints/advisory-revision/"><strong>Reviewed, Then Revised</strong></a> · A preprint tracking how affected-version claims in software advisories change after review.</li>
-<li><a href="https://ramgpt.org/preprints/representation-sensitivity/"><strong>Representation Sensitivity</strong></a> · A preprint testing whether equivalent representations change model results.</li>
-</ul>
