@@ -1,5 +1,9 @@
 <p align="center"><img src="./assets/header.svg" width="920" alt="bettercallcaleb: Security engineering, local AI, open source. What did the passing tests miss?"></p>
 
+<p align="center">
+  <a href="https://ramgpt.org/"><img src="./assets/portfolio.svg" width="150" alt="Portfolio"></a>
+  <a href="https://ramgpt.org/contributions/"><img src="./assets/contributions.svg" width="150" alt="Contributions"></a>
+</p>
 
 <p align="center"><a href="https://github.com/search?q=author%3Abettercallcaleb+is%3Apublic+is%3Apr&amp;type=pullrequests"><img src="./assets/activity.svg" width="920" alt="Selected work and public GitHub activity"></a></p>
 
@@ -19,7 +23,7 @@
 <tr><td><strong><a href="https://github.com/opticodev/servchart/pull/15">ServChart #15</a></strong></td><td>Lets operators hide selected containers with an opt-out label.</td></tr>
 </tbody></table>
 
-<p><a href="https://github.com/Pouzor/homelable/pull/697">Homelable #697</a> (IPv6 links in LiveView).</p>
+<p><a href="https://ramgpt.org/contributions/">Full contribution record →</a> &nbsp;·&nbsp; <a href="https://github.com/Pouzor/homelable/pull/697">Homelable #697</a> (IPv6 links in LiveView).</p>
 
 <h2>02 &nbsp;·&nbsp; Projects you can try</h2>
 
