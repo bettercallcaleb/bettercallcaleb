@@ -1,4 +1,4 @@
-import json, os, urllib.request, urllib.parse
+import json, os, re, urllib.request, urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -22,8 +22,25 @@ def update():
     rows = [(name,count(q)) for name,q in [('Merged PRs','is:pr is:merged'),('Open PRs','is:pr is:open'),('Issues filed','is:issue'),('Issues closed','is:issue is:closed')]]
     if not any(v for _,v in rows) or rows[3][1]>rows[2][1]:
         raise ValueError('Unexpected totals')
-    title = 'PUBLIC GITHUB ACTIVITY   /   '+datetime.now(timezone.utc).strftime('%Y-%m-%d UTC')
+    upstream = [(name, count('-user:bettercallcaleb ' + query)) for name, query in [
+        ('merged', 'is:pr is:merged'), ('open', 'is:pr is:open'),
+        ('closed without merge', 'is:pr is:closed is:unmerged')]]
+    if upstream[0][1] > rows[0][1] or upstream[1][1] > rows[1][1]:
+        raise ValueError('Unexpected upstream totals')
+    date = datetime.now(timezone.utc).strftime('%Y-%m-%d UTC')
+    title = 'PUBLIC GITHUB ACTIVITY   /   ' + date
+    path = Path('README.md')
+    readme = path.read_text()
+    start, end = '<!-- upstream-activity:start -->', '<!-- upstream-activity:end -->'
+    if readme.count(start) != 1 or readme.count(end) != 1:
+        raise ValueError('Missing or duplicate activity markers')
+    counts = ' · '.join(f'{value:,} {name}' for name, value in upstream)
+    block = f'{start}\n<p align="center"><strong>Upstream pull requests (excluding my own repos):</strong> {counts} <br><sub>Last refreshed: {date} · The graphic above includes my own public repositories.</sub></p>\n{end}'
+    updated, n = re.subn(re.escape(start) + r'.*?' + re.escape(end), lambda _: block, readme, flags=re.S)
+    if n != 1:
+        raise ValueError('Invalid activity marker order')
     Path('assets/activity.svg').write_text(render(rows,title))
+    path.write_text(updated)
 
 if __name__ == '__main__':
     update()
