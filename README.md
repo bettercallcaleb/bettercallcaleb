@@ -8,7 +8,7 @@
 <p align="center"><a href="https://github.com/search?q=author%3Abettercallcaleb+is%3Apublic+is%3Apr&amp;type=pullrequests"><img src="./assets/activity.svg" width="920" alt="Selected work and public GitHub activity"></a></p>
 
 <!-- upstream-activity:start -->
-<p align="center"><strong>Upstream pull requests (excluding my own repos):</strong> 30 merged · 13 open · 3 closed without merge <br><sub>Last refreshed: 2026-12-24 UTC · The graphic above includes my own public repositories.</sub></p>
+<p align="center"><strong>Upstream pull requests (excluding my own repos):</strong> 31 merged · 12 open · 3 closed without merge <br><sub>Last refreshed: 2026-12-24 UTC · The graphic above includes my own public repositories.</sub></p>
 <!-- upstream-activity:end -->
 
 <p align="center"><a href="https://github.com/networknt/light-4j/pull/2851"><img width="32%" src="./assets/0.svg" alt="Light-4j #2851 — Concurrent set serialization"/></a> <a href="https://github.com/turboderp-org/exllamav3/pull/513"><img width="32%" src="./assets/1.svg" alt="ExLlamaV3 #513 — State cleanup on failure"/></a> <a href="https://github.com/oscarbol09/branchbase/pull/179"><img width="32%" src="./assets/2.svg" alt="BranchBase #179 — Default branch mapping"/></a> </p>
