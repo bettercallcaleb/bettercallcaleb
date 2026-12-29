@@ -1,6 +1,7 @@
 import json, os, re, urllib.request, urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
+from highlights import update as update_highlights
 
 def count(query):
     url = 'https://api.github.com/search/issues?' + urllib.parse.urlencode({'q':'is:public author:bettercallcaleb '+query,'per_page':1})
@@ -39,7 +40,10 @@ def update():
     updated, n = re.subn(re.escape(start) + r'.*?' + re.escape(end), lambda _: block, readme, flags=re.S)
     if n != 1:
         raise ValueError('Invalid activity marker order')
+    updated, cards, _ = update_highlights(updated)
     Path('assets/activity.svg').write_text(render(rows,title))
+    for i, card in enumerate(cards):
+        Path(f'assets/{i}.svg').write_text(card)
     path.write_text(updated)
 
 if __name__ == '__main__':

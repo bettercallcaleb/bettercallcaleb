@@ -11,23 +11,29 @@
 <p align="center"><strong>Upstream pull requests (excluding my own repos):</strong> 46 merged · 13 open · 5 closed without merge <br><sub>Last refreshed: 2026-12-29 UTC · The graphic above includes my own public repositories.</sub></p>
 <!-- upstream-activity:end -->
 
-<p align="center"><a href="https://github.com/networknt/light-4j/pull/2851"><img width="32%" src="./assets/0.svg" alt="Light-4j #2851 — Concurrent set serialization"/></a> <a href="https://github.com/turboderp-org/exllamav3/pull/513"><img width="32%" src="./assets/1.svg" alt="ExLlamaV3 #513 — State cleanup on failure"/></a> <a href="https://github.com/oscarbol09/branchbase/pull/179"><img width="32%" src="./assets/2.svg" alt="BranchBase #179 — Default branch mapping"/></a> </p>
+<!-- merged-highlights:start -->
+<p align="center"><a href="https://github.com/ikawrakow/ik_llama.cpp/pull/3373"><img width="32%" src="./assets/0.svg" alt="ik_llama.cpp #3373 — ggml: keep the scheduler copy fixed across graph reuse"/></a> <a href="https://github.com/networknt/light-4j/pull/3003"><img width="32%" src="./assets/1.svg" alt="light-4j #3003 — Resolve string values when config injection renames map keys"/></a> <a href="https://github.com/networknt/light-4j/pull/2994"><img width="32%" src="./assets/2.svg" alt="light-4j #2994 — Use locale-independent bootstrap config lookups"/></a></p>
+<!-- merged-highlights:end -->
 
-<p align="center"><img src="./assets/stack.svg" width="920" alt="Java, Python, Linux, Git, Docker, GPU"></p>
+<p align="center"><img src="./assets/stack.svg" width="920" alt="Java, Python, C++, CUDA, Linux, Git, Docker, GPU"></p>
 
-<h2>01 &nbsp;·&nbsp; Upstream contributions</h2>
+<h2>01 &nbsp;·&nbsp; Recent merged upstream contributions</h2>
 
 <table>
-<thead><tr><th>Project</th><th>What changed</th></tr></thead>
+<thead><tr><th>Project</th><th>What changed</th><th>Merged (UTC)</th></tr></thead>
+<!-- merged-table:start -->
 <tbody>
-<tr><td><strong><a href="https://github.com/networknt/light-4j/pull/2851">Light-4j #2851</a></strong></td><td>Fixed serialization of a non-empty concurrent set while preserving set behavior.</td></tr>
-<tr><td><strong><a href="https://github.com/turboderp-org/exllamav3/pull/513">ExLlamaV3 #513</a></strong></td><td>Released recurrent-state slots when allocation fails, rather than leaking them.</td></tr>
-<tr><td><strong><a href="https://github.com/oscarbol09/branchbase/pull/179">BranchBase #179</a></strong></td><td>Made an empty default branch follow the Git driver’s base-branch mapping.</td></tr>
-<tr><td><strong><a href="https://github.com/pingdotgg/t3code/pull/35307">T3 Code #35307</a></strong></td><td>Reports missing tar or gzip before downloading an SSH runtime.</td></tr>
-<tr><td><strong><a href="https://github.com/opticodev/servchart/pull/15">ServChart #15</a></strong></td><td>Lets operators hide selected containers with an opt-out label.</td></tr>
-</tbody></table>
+<tr><td><strong><a href="https://github.com/ikawrakow/ik_llama.cpp/pull/3373">ik_llama.cpp #3373</a></strong></td><td>ggml: keep the scheduler copy fixed across graph reuse</td><td>2026-12-29</td></tr>
+<tr><td><strong><a href="https://github.com/networknt/light-4j/pull/3003">light-4j #3003</a></strong></td><td>Resolve string values when config injection renames map keys</td><td>2026-12-28</td></tr>
+<tr><td><strong><a href="https://github.com/networknt/light-4j/pull/2994">light-4j #2994</a></strong></td><td>Use locale-independent bootstrap config lookups</td><td>2026-12-28</td></tr>
+<tr><td><strong><a href="https://github.com/ikawrakow/ik_llama.cpp/pull/3369">ik_llama.cpp #3369</a></strong></td><td>gemma4: guard SWA hint for multiple sequences</td><td>2026-12-28</td></tr>
+<tr><td><strong><a href="https://github.com/networknt/light-4j/pull/2890">light-4j #2890</a></strong></td><td>Normalize the leading slash in PathTemplateMatcher.get</td><td>2026-12-27</td></tr>
+<tr><td><strong><a href="https://github.com/networknt/light-4j/pull/2953">light-4j #2953</a></strong></td><td>Select the longest matching path segment prefix for JWT and SWT</td><td>2026-12-27</td></tr>
+</tbody>
+<!-- merged-table:end -->
+</table>
 
-<p><a href="https://ramgpt.org/contributions/">Full contribution record →</a> &nbsp;·&nbsp; <a href="https://github.com/Pouzor/homelable/pull/697">Homelable #697</a> (IPv6 links in LiveView).</p>
+<p><a href="https://ramgpt.org/contributions/">Full contribution record →</a></p>
 
 <h2>02 &nbsp;·&nbsp; Projects you can try</h2>
 
