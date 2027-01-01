@@ -8,7 +8,7 @@
 <p align="center"><a href="https://github.com/search?q=author%3Abettercallcaleb+is%3Apublic+is%3Apr&amp;type=pullrequests"><img src="./assets/activity.svg" width="920" alt="Selected work and public GitHub activity"></a></p>
 
 <!-- upstream-activity:start -->
-<p align="center"><strong>Upstream pull requests (excluding my own repos):</strong> 46 merged · 13 open · 5 closed without merge <br><sub>Last refreshed: 2026-12-31 UTC · The graphic above includes my own public repositories.</sub></p>
+<p align="center"><strong>Upstream pull requests (excluding my own repos):</strong> 46 merged · 14 open · 5 closed without merge <br><sub>Last refreshed: 2027-01-01 UTC · The graphic above includes my own public repositories.</sub></p>
 <!-- upstream-activity:end -->
 
 <!-- merged-highlights:start -->
